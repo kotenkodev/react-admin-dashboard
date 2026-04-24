@@ -25,7 +25,7 @@ export default function ChartBox({
     <div className="chartBox">
       <div className="boxInfo">
         <div className="title">
-          <img src="/user.svg" alt="" />
+          <img src={icon} alt="" />
           <span>{title}</span>
         </div>
         <h1>{number}</h1>
