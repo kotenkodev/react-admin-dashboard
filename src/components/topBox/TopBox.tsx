@@ -15,7 +15,7 @@ export default function TopBox() {
                 <span className="email">{user.email}</span>
               </div>
             </div>
-            <span className="amout">${user.amount}</span>
+            <span className="amount">${user.amount}</span>
           </div>
         ))}
       </div>

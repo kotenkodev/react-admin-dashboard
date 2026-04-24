@@ -9,7 +9,7 @@ export default function Menu() {
         <div key={item.id} className="item">
           <span className="title">{item.title}</span>
           {item.listItems.map((listItem) => (
-            <Link to={listItem.url} className="listItem">
+            <Link key={listItem.id} to={listItem.url} className="listItem">
               <img src={listItem.icon} alt="" />
               <span className="listItemTitle">{listItem.title}</span>
             </Link>
