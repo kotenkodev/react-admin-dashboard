@@ -10,7 +10,7 @@ const columns: GridColDef[] = [
   {
     field: "img",
     headerName: "Image",
-    width: 100,
+    width: 90,
     renderCell: (params) => {
       return <img src={params.row.img || "/noavatar.png"} alt="" />;
     },
@@ -25,7 +25,7 @@ const columns: GridColDef[] = [
     field: "color",
     type: "string",
     headerName: "Color",
-    width: 150,
+    width: 100,
   },
   {
     field: "price",
@@ -37,12 +37,12 @@ const columns: GridColDef[] = [
     field: "producer",
     headerName: "Producer",
     type: "string",
-    width: 200,
+    width: 150,
   },
   {
     field: "createdAt",
     headerName: "Created At",
-    width: 200,
+    width: 100,
     type: "string",
   },
   {
