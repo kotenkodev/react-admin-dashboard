@@ -2,9 +2,11 @@ import type { GridColDef } from "@mui/x-data-grid";
 import DataTable from "../../components/dataTable/DataTable";
 import { userRows } from "../../data";
 import "./users.scss";
+import { useState } from "react";
+import AddUser from "../../components/addUser/AddUser";
 
 const columns: GridColDef[] = [
-  { field: "id", headerName: "ID", width: 45 },
+  { field: "id", headerName: "ID", width: 90 },
   {
     field: "img",
     headerName: "Avatar",
@@ -50,19 +52,22 @@ const columns: GridColDef[] = [
   {
     field: "verified",
     headerName: "Verified",
-    width: 150,
+    width: 100,
     type: "boolean",
   },
 ];
 
 export default function Users() {
+  const [open, setOpen] = useState(false);
+
   return (
     <div className="users">
       <div className="info">
         <h1>Users</h1>
-        <button>Add New User</button>
+        <button onClick={() => setOpen(true)}>Add New User</button>
       </div>
       <DataTable slug="users" columns={columns} rows={userRows} />
+      {open && <AddUser setOpen={setOpen} columns={columns} slug="user" />}
     </div>
   );
 }

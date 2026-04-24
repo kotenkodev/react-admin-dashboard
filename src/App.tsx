@@ -40,7 +40,7 @@ function App() {
           element: <Users />,
         },
         {
-          path: "/users",
+          path: "/products",
           element: <Products />,
         },
       ],
