@@ -6,7 +6,7 @@ interface ChartBoxProps {
   title: string;
   number: string;
   icon: string;
-  chartData: any[];
+  chartData: object[];
   dataKey: string;
   color: string;
   percentage: number;

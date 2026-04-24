@@ -1,6 +1,9 @@
+import BarChartBox from "../../components/barChartBox/BarChartBox";
 import ChartBox from "../../components/chartBox/ChartBox";
 import TopBox from "../../components/topBox/TopBox";
 import {
+  barChartBoxRevenue,
+  barChartBoxVisit,
   chartBoxConversion,
   chartBoxProduct,
   chartBoxRevenue,
@@ -28,8 +31,12 @@ export default function Home() {
         <ChartBox {...chartBoxRevenue} />
       </div>
       <div className="box box7">box7</div>
-      <div className="box box8">box8</div>
-      <div className="box box9">box9</div>
+      <div className="box box8">
+        <BarChartBox {...barChartBoxRevenue} />
+      </div>
+      <div className="box box9">
+        <BarChartBox {...barChartBoxVisit} />
+      </div>
     </div>
   );
 }
