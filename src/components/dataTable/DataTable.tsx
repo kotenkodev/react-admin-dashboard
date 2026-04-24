@@ -1,6 +1,8 @@
 import { DataGrid, GridToolbar, type GridColDef } from "@mui/x-data-grid";
 import { Link } from "react-router-dom";
 import "./dataTable.scss";
+import { useMutation } from "@tanstack/react-query";
+import { queryClient } from "../../App";
 
 type DataTableProps = {
   columns: GridColDef[];
@@ -9,9 +11,19 @@ type DataTableProps = {
 };
 
 export default function DataTable({ columns, rows, slug }: DataTableProps) {
+  const mutation = useMutation({
+    mutationFn: (id: number) => {
+      return fetch(`http://localhost:8800/api/${slug}/${id}`, {
+        method: "DELETE",
+      });
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: [`${slug}`] });
+    },
+  });
+
   const handleDelete = (id: number) => {
-    //delete the item
-    // mutation.mutate(id)
+    mutation.mutate(id);
   };
 
   const actionColumn: GridColDef = {

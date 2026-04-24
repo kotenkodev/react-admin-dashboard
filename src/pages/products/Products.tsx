@@ -13,7 +13,11 @@ const columns: GridColDef[] = [
     headerName: "Image",
     width: 90,
     renderCell: (params) => {
-      return <img src={params.row.img || "/noavatar.png"} alt="" />;
+      return (
+        <div style={{ display: "flex", alignItems: "center", height: "100%" }}>
+          <img src={params.row.img || "/noavatar.png"} alt="" />
+        </div>
+      );
     },
   },
   {
