@@ -35,7 +35,7 @@ export default function ChartBox({
       </div>
       <div className="chartInfo">
         <div className="chart">
-          <ResponsiveContainer width="100%" height="100%">
+          <ResponsiveContainer width="99%" height="100%">
             <LineChart data={chartData}>
               <Tooltip
                 labelStyle={{ display: "none" }}

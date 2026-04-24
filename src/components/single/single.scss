@@ -1,7 +1,12 @@
 @import "../../styles/variables.scss";
+@import "../../styles/responsive.scss";
 
 .single {
   display: flex;
+
+  @include lg {
+    flex-direction: column;
+  }
 
   .view {
     flex: 1;
@@ -11,6 +16,11 @@
         display: flex;
         align-items: center;
         gap: 20px;
+
+        @include sm {
+          flex-direction: column;
+          text-align: center;
+        }
 
         button {
           padding: 10px;
@@ -58,10 +68,18 @@
       margin-top: 50px;
       width: 80%;
       height: 400px;
+
+      @include md {
+        width: 100%;
+      }
     }
   }
   .activities {
     flex: 1;
+
+    @include lg {
+      margin-top: 50px;
+    }
 
     h2 {
       margin-bottom: 20px;
@@ -91,6 +109,14 @@
           min-width: 480px;
           padding: 15px;
           background-color: #f45b6810;
+
+          @include md {
+            min-width: 250px;
+          }
+
+          @include sm {
+            min-width: 200px;
+          }
 
           p {
             margin-bottom: 5px;

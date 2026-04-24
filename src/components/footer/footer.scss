@@ -1,8 +1,14 @@
+@import "../../styles/responsive.scss";
+
 .footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 30px;
+
+  @include sm {
+    padding: 20px 10px;
+  }
 
   span {
     &:first-child {
