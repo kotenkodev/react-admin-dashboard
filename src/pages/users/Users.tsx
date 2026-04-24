@@ -3,7 +3,7 @@ import DataTable from "../../components/dataTable/DataTable";
 import { userRows } from "../../data";
 import "./users.scss";
 import { useState } from "react";
-import AddUser from "../../components/addUser/AddUser";
+import Add from "../../components/add/Add";
 
 const columns: GridColDef[] = [
   { field: "id", headerName: "ID", width: 90 },
@@ -67,7 +67,7 @@ export default function Users() {
         <button onClick={() => setOpen(true)}>Add New User</button>
       </div>
       <DataTable slug="users" columns={columns} rows={userRows} />
-      {open && <AddUser setOpen={setOpen} columns={columns} slug="user" />}
+      {open && <Add setOpen={setOpen} columns={columns} slug="user" />}
     </div>
   );
 }
