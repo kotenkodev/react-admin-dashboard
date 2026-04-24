@@ -1,0 +1,27 @@
+@import "../../styles/variables.scss";
+
+.menu {
+  .item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+
+    .title {
+      font-style: 12px;
+      font-weight: 200;
+      color: $soft-color;
+    }
+
+    .listItem {
+      gap: 10px;
+      display: flex;
+      align-items: center;
+      padding: 10px;
+
+      &:hover {
+        background-color: $soft-bg;
+      }
+    }
+  }
+}
